@@ -1,0 +1,11 @@
+.env
+*.tfvars
+*tfvars*
+*.tfstate
+*tfstate*
+*tfplan
+*tfplan*
+.terraform
+.ansible
+inventory.ini
+.ansible.cfg
